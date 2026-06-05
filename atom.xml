@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ta0的小站</title>
-  <icon>https://ta0.fun/icon.png</icon>
+  <icon>https://tao0845.github.io/icon.png</icon>
   <subtitle>网安小白的成长记录</subtitle>
-  <link href="https://ta0.fun/atom.xml" rel="self"/>
+  <link href="https://tao0845.github.io/atom.xml" rel="self"/>
   
-  <link href="https://ta0.fun/"/>
+  <link href="https://tao0845.github.io/"/>
   <updated>2025-12-17T05:04:04.439Z</updated>
-  <id>https://ta0.fun/</id>
+  <id>https://tao0845.github.io/</id>
   
   <author>
     <name>ta0</name>
@@ -18,8 +18,8 @@
   
   <entry>
     <title>VianuCTF2025-Writeup</title>
-    <link href="https://ta0.fun/posts/aa344180/"/>
-    <id>https://ta0.fun/posts/aa344180/</id>
+    <link href="https://tao0845.github.io/posts/aa344180/"/>
+    <id>https://tao0845.github.io/posts/aa344180/</id>
     <published>2025-12-17T05:00:47.874Z</published>
     <updated>2025-12-17T05:04:04.439Z</updated>
     
@@ -35,15 +35,15 @@
     
     
     
-    <category term="CTFWP" scheme="https://ta0.fun/categories/CTFWP/"/>
+    <category term="CTFWP" scheme="https://tao0845.github.io/categories/CTFWP/"/>
     
     
   </entry>
   
   <entry>
     <title>老乡鸡CTF-Writeup</title>
-    <link href="https://ta0.fun/posts/d34a19fb/"/>
-    <id>https://ta0.fun/posts/d34a19fb/</id>
+    <link href="https://tao0845.github.io/posts/d34a19fb/"/>
+    <id>https://tao0845.github.io/posts/d34a19fb/</id>
     <published>2025-12-14T13:40:09.227Z</published>
     <updated>2025-12-15T03:27:41.835Z</updated>
     
@@ -58,15 +58,15 @@
     
     
     
-    <category term="CTFWP" scheme="https://ta0.fun/categories/CTFWP/"/>
+    <category term="CTFWP" scheme="https://tao0845.github.io/categories/CTFWP/"/>
     
     
   </entry>
   
   <entry>
     <title>NiteCTF2025-Writeup</title>
-    <link href="https://ta0.fun/posts/7ca5dbd/"/>
-    <id>https://ta0.fun/posts/7ca5dbd/</id>
+    <link href="https://tao0845.github.io/posts/7ca5dbd/"/>
+    <id>https://tao0845.github.io/posts/7ca5dbd/</id>
     <published>2025-12-14T13:38:18.322Z</published>
     <updated>2025-12-15T03:26:16.199Z</updated>
     
@@ -81,15 +81,15 @@
     
     
     
-    <category term="CTFWP" scheme="https://ta0.fun/categories/CTFWP/"/>
+    <category term="CTFWP" scheme="https://tao0845.github.io/categories/CTFWP/"/>
     
     
   </entry>
   
   <entry>
     <title>nexhuntCTF-Writeup</title>
-    <link href="https://ta0.fun/posts/57b83d00/"/>
-    <id>https://ta0.fun/posts/57b83d00/</id>
+    <link href="https://tao0845.github.io/posts/57b83d00/"/>
+    <id>https://tao0845.github.io/posts/57b83d00/</id>
     <published>2025-12-14T13:37:22.338Z</published>
     <updated>2025-12-15T03:27:37.665Z</updated>
     
@@ -104,15 +104,15 @@
     
     
     
-    <category term="CTFWP" scheme="https://ta0.fun/categories/CTFWP/"/>
+    <category term="CTFWP" scheme="https://tao0845.github.io/categories/CTFWP/"/>
     
     
   </entry>
   
   <entry>
     <title>DASCTF2025下半年赛-Writeup</title>
-    <link href="https://ta0.fun/posts/fa26c9c2/"/>
-    <id>https://ta0.fun/posts/fa26c9c2/</id>
+    <link href="https://tao0845.github.io/posts/fa26c9c2/"/>
+    <id>https://tao0845.github.io/posts/fa26c9c2/</id>
     <published>2025-12-14T13:35:18.280Z</published>
     <updated>2025-12-15T03:25:37.154Z</updated>
     
@@ -127,15 +127,15 @@
     
     
     
-    <category term="CTFWP" scheme="https://ta0.fun/categories/CTFWP/"/>
+    <category term="CTFWP" scheme="https://tao0845.github.io/categories/CTFWP/"/>
     
     
   </entry>
   
   <entry>
     <title>ISCTF2025-Writeup</title>
-    <link href="https://ta0.fun/posts/23ac0af4/"/>
-    <id>https://ta0.fun/posts/23ac0af4/</id>
+    <link href="https://tao0845.github.io/posts/23ac0af4/"/>
+    <id>https://tao0845.github.io/posts/23ac0af4/</id>
     <published>2025-12-14T13:34:13.781Z</published>
     <updated>2025-12-15T03:27:39.843Z</updated>
     
@@ -150,15 +150,15 @@
     
     
     
-    <category term="CTFWP" scheme="https://ta0.fun/categories/CTFWP/"/>
+    <category term="CTFWP" scheme="https://tao0845.github.io/categories/CTFWP/"/>
     
     
   </entry>
   
   <entry>
     <title>HeroCTF2025</title>
-    <link href="https://ta0.fun/posts/17991232/"/>
-    <id>https://ta0.fun/posts/17991232/</id>
+    <link href="https://tao0845.github.io/posts/17991232/"/>
+    <id>https://tao0845.github.io/posts/17991232/</id>
     <published>2025-12-14T13:29:54.971Z</published>
     <updated>2025-12-14T13:42:18.587Z</updated>
     
@@ -174,15 +174,15 @@
     
     
     
-    <category term="CTFWP" scheme="https://ta0.fun/categories/CTFWP/"/>
+    <category term="CTFWP" scheme="https://tao0845.github.io/categories/CTFWP/"/>
     
     
   </entry>
   
   <entry>
     <title>用友U8 Cloud FileManageServlet/LoginVideoServlet反序列化</title>
-    <link href="https://ta0.fun/posts/57292570/"/>
-    <id>https://ta0.fun/posts/57292570/</id>
+    <link href="https://tao0845.github.io/posts/57292570/"/>
+    <id>https://tao0845.github.io/posts/57292570/</id>
     <published>2025-10-11T03:24:11.604Z</published>
     <updated>2025-10-22T04:49:06.296Z</updated>
     
@@ -197,17 +197,17 @@
     
     
     
-    <category term="WEB安全" scheme="https://ta0.fun/categories/WEB%E5%AE%89%E5%85%A8/"/>
+    <category term="WEB安全" scheme="https://tao0845.github.io/categories/WEB%E5%AE%89%E5%85%A8/"/>
     
     
-    <category term="JAVA" scheme="https://ta0.fun/tags/JAVA/"/>
+    <category term="JAVA" scheme="https://tao0845.github.io/tags/JAVA/"/>
     
   </entry>
   
   <entry>
     <title>用友U8 Cloud NCCloudGatewayServlet接口 命令执行漏洞</title>
-    <link href="https://ta0.fun/posts/323bf891/"/>
-    <id>https://ta0.fun/posts/323bf891/</id>
+    <link href="https://tao0845.github.io/posts/323bf891/"/>
+    <id>https://tao0845.github.io/posts/323bf891/</id>
     <published>2025-10-11T03:21:47.320Z</published>
     <updated>2025-10-11T03:34:47.326Z</updated>
     
@@ -222,17 +222,17 @@
     
     
     
-    <category term="WEB安全" scheme="https://ta0.fun/categories/WEB%E5%AE%89%E5%85%A8/"/>
+    <category term="WEB安全" scheme="https://tao0845.github.io/categories/WEB%E5%AE%89%E5%85%A8/"/>
     
     
-    <category term="JAVA" scheme="https://ta0.fun/tags/JAVA/"/>
+    <category term="JAVA" scheme="https://tao0845.github.io/tags/JAVA/"/>
     
   </entry>
   
   <entry>
     <title>MAZESEC-Delete</title>
-    <link href="https://ta0.fun/posts/75928fc0/"/>
-    <id>https://ta0.fun/posts/75928fc0/</id>
+    <link href="https://tao0845.github.io/posts/75928fc0/"/>
+    <id>https://tao0845.github.io/posts/75928fc0/</id>
     <published>2025-10-11T03:19:04.722Z</published>
     <updated>2025-10-11T03:31:11.929Z</updated>
     
@@ -247,19 +247,19 @@
     
     
     
-    <category term="MAZESEC" scheme="https://ta0.fun/categories/MAZESEC/"/>
+    <category term="MAZESEC" scheme="https://tao0845.github.io/categories/MAZESEC/"/>
     
     
-    <category term="CVE-2024-6028" scheme="https://ta0.fun/tags/CVE-2024-6028/"/>
+    <category term="CVE-2024-6028" scheme="https://tao0845.github.io/tags/CVE-2024-6028/"/>
     
-    <category term="bash" scheme="https://ta0.fun/tags/bash/"/>
+    <category term="bash" scheme="https://tao0845.github.io/tags/bash/"/>
     
   </entry>
   
   <entry>
     <title>MAZESEC-chain</title>
-    <link href="https://ta0.fun/posts/2fc2226d/"/>
-    <id>https://ta0.fun/posts/2fc2226d/</id>
+    <link href="https://tao0845.github.io/posts/2fc2226d/"/>
+    <id>https://tao0845.github.io/posts/2fc2226d/</id>
     <published>2025-10-11T03:16:08.275Z</published>
     <updated>2025-10-11T03:31:11.927Z</updated>
     
@@ -274,19 +274,19 @@
     
     
     
-    <category term="MAZESEC" scheme="https://ta0.fun/categories/MAZESEC/"/>
+    <category term="MAZESEC" scheme="https://tao0845.github.io/categories/MAZESEC/"/>
     
     
-    <category term="dns_spoof" scheme="https://ta0.fun/tags/dns-spoof/"/>
+    <category term="dns_spoof" scheme="https://tao0845.github.io/tags/dns-spoof/"/>
     
-    <category term="apt_spoof" scheme="https://ta0.fun/tags/apt-spoof/"/>
+    <category term="apt_spoof" scheme="https://tao0845.github.io/tags/apt-spoof/"/>
     
   </entry>
   
   <entry>
     <title>MAZESEC-Ronos</title>
-    <link href="https://ta0.fun/posts/10540780/"/>
-    <id>https://ta0.fun/posts/10540780/</id>
+    <link href="https://tao0845.github.io/posts/10540780/"/>
+    <id>https://tao0845.github.io/posts/10540780/</id>
     <published>2025-10-11T03:14:08.066Z</published>
     <updated>2025-10-11T03:31:11.931Z</updated>
     
@@ -301,19 +301,19 @@
     
     
     
-    <category term="MAZESEC" scheme="https://ta0.fun/categories/MAZESEC/"/>
+    <category term="MAZESEC" scheme="https://tao0845.github.io/categories/MAZESEC/"/>
     
     
-    <category term="awk" scheme="https://ta0.fun/tags/awk/"/>
+    <category term="awk" scheme="https://tao0845.github.io/tags/awk/"/>
     
-    <category term="tmp隔离" scheme="https://ta0.fun/tags/tmp%E9%9A%94%E7%A6%BB/"/>
+    <category term="tmp隔离" scheme="https://tao0845.github.io/tags/tmp%E9%9A%94%E7%A6%BB/"/>
     
   </entry>
   
   <entry>
     <title>Langflow权限提升漏洞</title>
-    <link href="https://ta0.fun/posts/31287ede/"/>
-    <id>https://ta0.fun/posts/31287ede/</id>
+    <link href="https://tao0845.github.io/posts/31287ede/"/>
+    <id>https://tao0845.github.io/posts/31287ede/</id>
     <published>2025-09-24T05:13:56.097Z</published>
     <updated>2025-09-24T05:22:49.771Z</updated>
     
@@ -328,15 +328,15 @@
     
     
     
-    <category term="WEB安全" scheme="https://ta0.fun/categories/WEB%E5%AE%89%E5%85%A8/"/>
+    <category term="WEB安全" scheme="https://tao0845.github.io/categories/WEB%E5%AE%89%E5%85%A8/"/>
     
     
   </entry>
   
   <entry>
     <title>用友U8 Cloud IPFxxFileService 文件上传限制不当漏洞</title>
-    <link href="https://ta0.fun/posts/f02bb322/"/>
-    <id>https://ta0.fun/posts/f02bb322/</id>
+    <link href="https://tao0845.github.io/posts/f02bb322/"/>
+    <id>https://tao0845.github.io/posts/f02bb322/</id>
     <published>2025-09-23T07:50:58.706Z</published>
     <updated>2025-09-24T04:57:37.040Z</updated>
     
@@ -351,17 +351,17 @@
     
     
     
-    <category term="WEB安全" scheme="https://ta0.fun/categories/WEB%E5%AE%89%E5%85%A8/"/>
+    <category term="WEB安全" scheme="https://tao0845.github.io/categories/WEB%E5%AE%89%E5%85%A8/"/>
     
     
-    <category term="JAVA" scheme="https://ta0.fun/tags/JAVA/"/>
+    <category term="JAVA" scheme="https://tao0845.github.io/tags/JAVA/"/>
     
   </entry>
   
   <entry>
     <title>JAVA常见内存马</title>
-    <link href="https://ta0.fun/posts/1bb25fe1/"/>
-    <id>https://ta0.fun/posts/1bb25fe1/</id>
+    <link href="https://tao0845.github.io/posts/1bb25fe1/"/>
+    <id>https://tao0845.github.io/posts/1bb25fe1/</id>
     <published>2025-09-23T07:49:17.183Z</published>
     <updated>2025-09-23T07:51:56.709Z</updated>
     
@@ -376,17 +376,17 @@
     
     
     
-    <category term="WEB安全" scheme="https://ta0.fun/categories/WEB%E5%AE%89%E5%85%A8/"/>
+    <category term="WEB安全" scheme="https://tao0845.github.io/categories/WEB%E5%AE%89%E5%85%A8/"/>
     
     
-    <category term="JAVA" scheme="https://ta0.fun/tags/JAVA/"/>
+    <category term="JAVA" scheme="https://tao0845.github.io/tags/JAVA/"/>
     
   </entry>
   
   <entry>
     <title>Spring jdk17原生链</title>
-    <link href="https://ta0.fun/posts/b88a52de/"/>
-    <id>https://ta0.fun/posts/b88a52de/</id>
+    <link href="https://tao0845.github.io/posts/b88a52de/"/>
+    <id>https://tao0845.github.io/posts/b88a52de/</id>
     <published>2025-09-04T04:48:43.913Z</published>
     <updated>2025-09-04T07:08:20.124Z</updated>
     
@@ -402,17 +402,17 @@
     
     
     
-    <category term="WEB安全" scheme="https://ta0.fun/categories/WEB%E5%AE%89%E5%85%A8/"/>
+    <category term="WEB安全" scheme="https://tao0845.github.io/categories/WEB%E5%AE%89%E5%85%A8/"/>
     
     
-    <category term="JAVA" scheme="https://ta0.fun/tags/JAVA/"/>
+    <category term="JAVA" scheme="https://tao0845.github.io/tags/JAVA/"/>
     
   </entry>
   
   <entry>
     <title>JDK17下的CC链分析</title>
-    <link href="https://ta0.fun/posts/7705fe97/"/>
-    <id>https://ta0.fun/posts/7705fe97/</id>
+    <link href="https://tao0845.github.io/posts/7705fe97/"/>
+    <id>https://tao0845.github.io/posts/7705fe97/</id>
     <published>2025-09-03T05:32:59.288Z</published>
     <updated>2025-09-04T01:42:33.901Z</updated>
     
@@ -428,17 +428,17 @@
     
     
     
-    <category term="WEB安全" scheme="https://ta0.fun/categories/WEB%E5%AE%89%E5%85%A8/"/>
+    <category term="WEB安全" scheme="https://tao0845.github.io/categories/WEB%E5%AE%89%E5%85%A8/"/>
     
     
-    <category term="JAVA" scheme="https://ta0.fun/tags/JAVA/"/>
+    <category term="JAVA" scheme="https://tao0845.github.io/tags/JAVA/"/>
     
   </entry>
   
   <entry>
     <title>OverTheWire-Natas</title>
-    <link href="https://ta0.fun/posts/c70009a1/"/>
-    <id>https://ta0.fun/posts/c70009a1/</id>
+    <link href="https://tao0845.github.io/posts/c70009a1/"/>
+    <id>https://tao0845.github.io/posts/c70009a1/</id>
     <published>2025-08-21T06:15:33.367Z</published>
     <updated>2025-08-21T06:16:00.888Z</updated>
     
@@ -453,17 +453,17 @@
     
     
     
-    <category term="OverTheWire" scheme="https://ta0.fun/categories/OverTheWire/"/>
+    <category term="OverTheWire" scheme="https://tao0845.github.io/categories/OverTheWire/"/>
     
     
-    <category term="linux" scheme="https://ta0.fun/tags/linux/"/>
+    <category term="linux" scheme="https://tao0845.github.io/tags/linux/"/>
     
   </entry>
   
   <entry>
     <title>MazeSec-Novice</title>
-    <link href="https://ta0.fun/posts/fbd08121/"/>
-    <id>https://ta0.fun/posts/fbd08121/</id>
+    <link href="https://tao0845.github.io/posts/fbd08121/"/>
+    <id>https://tao0845.github.io/posts/fbd08121/</id>
     <published>2025-08-21T06:10:04.380Z</published>
     <updated>2025-08-21T06:11:45.208Z</updated>
     
@@ -478,21 +478,21 @@
     
     
     
-    <category term="MAZESEC" scheme="https://ta0.fun/categories/MAZESEC/"/>
+    <category term="MAZESEC" scheme="https://tao0845.github.io/categories/MAZESEC/"/>
     
     
-    <category term="AS-REP Roasting" scheme="https://ta0.fun/tags/AS-REP-Roasting/"/>
+    <category term="AS-REP Roasting" scheme="https://tao0845.github.io/tags/AS-REP-Roasting/"/>
     
-    <category term="GenericWrite" scheme="https://ta0.fun/tags/GenericWrite/"/>
+    <category term="GenericWrite" scheme="https://tao0845.github.io/tags/GenericWrite/"/>
     
-    <category term="RBCD" scheme="https://ta0.fun/tags/RBCD/"/>
+    <category term="RBCD" scheme="https://tao0845.github.io/tags/RBCD/"/>
     
   </entry>
   
   <entry>
     <title>MazeSec-Bicker</title>
-    <link href="https://ta0.fun/posts/b298e578/"/>
-    <id>https://ta0.fun/posts/b298e578/</id>
+    <link href="https://tao0845.github.io/posts/b298e578/"/>
+    <id>https://tao0845.github.io/posts/b298e578/</id>
     <published>2025-08-21T06:08:23.552Z</published>
     <updated>2025-08-21T06:11:45.206Z</updated>
     
@@ -507,12 +507,12 @@
     
     
     
-    <category term="MAZESEC" scheme="https://ta0.fun/categories/MAZESEC/"/>
+    <category term="MAZESEC" scheme="https://tao0845.github.io/categories/MAZESEC/"/>
     
     
-    <category term="DPAPI" scheme="https://ta0.fun/tags/DPAPI/"/>
+    <category term="DPAPI" scheme="https://tao0845.github.io/tags/DPAPI/"/>
     
-    <category term="DNSAdmins" scheme="https://ta0.fun/tags/DNSAdmins/"/>
+    <category term="DNSAdmins" scheme="https://tao0845.github.io/tags/DNSAdmins/"/>
     
   </entry>
   
