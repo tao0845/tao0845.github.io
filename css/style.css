@@ -145,12 +145,12 @@ a {
   letter-spacing: -0.01em;
 }
 
-.brand-dot {
-  width: 8px;
-  height: 8px;
+.brand-avatar {
+  width: 26px;
+  height: 26px;
   border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 12px var(--accent);
+  object-fit: cover;
+  border: 1px solid var(--border-hover);
 }
 
 .site-nav {
