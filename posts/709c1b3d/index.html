@@ -836,6 +836,43 @@ Congratulations on completing this CTF<span class="token operator">!</span>    <
         </a>
         
       </div>
+
+      
+      <section class="comments-section" id="comments" data-post-key="709c1b3d">
+        <div class="comments-header">
+          <h2 class="comments-heading">评论</h2>
+          <span class="comments-count" id="comments-count">0 条</span>
+        </div>
+
+        <form class="comment-form" id="comment-form" novalidate>
+          <div class="comment-form-row">
+            <input
+              type="text"
+              id="comment-author"
+              class="comment-input"
+              placeholder="输入你的 ID / 昵称"
+              maxlength="24"
+              autocomplete="nickname"
+              required
+            >
+          </div>
+          <textarea
+            id="comment-content"
+            class="comment-textarea"
+            placeholder="写下你的想法...（纯文本渲染，不支持 HTML 标签）"
+            rows="3"
+            maxlength="1000"
+            required
+          ></textarea>
+          <div class="comment-form-footer">
+            <span class="comment-hint" id="comment-hint">评论仅保存在当前浏览器本地</span>
+            <button type="submit" class="comment-submit">发表评论</button>
+          </div>
+        </form>
+
+        <div class="comment-list" id="comment-list"></div>
+      </section>
+      
     </footer>
   </article>
 
