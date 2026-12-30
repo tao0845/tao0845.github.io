@@ -6,7 +6,7 @@
   <link href="https://tao0845.github.io/atom.xml" rel="self"/>
   
   <link href="https://tao0845.github.io/"/>
-  <updated>2025-12-17T05:04:04.439Z</updated>
+  <updated>2026-12-30T07:01:27.772Z</updated>
   <id>https://tao0845.github.io/</id>
   
   <author>
@@ -15,6 +15,30 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>2026年度总结</title>
+    <link href="https://tao0845.github.io/posts/a2933df3/"/>
+    <id>https://tao0845.github.io/posts/a2933df3/</id>
+    <published>2026-12-30T05:53:36.000Z</published>
+    <updated>2026-12-30T07:01:27.772Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;第一次写年度总结。今年算是比较平静的一年，身份完成了从本科生到研究生的转变，每一半都在羡慕另一半的自己。gap期还是挺爽的，总体上没什么压力。鉴于本人文字水平有限，所以打算以流水账的形式，简单记录一下2026。&lt;/p&gt;
+&lt;h2 id=&quot;一月&quot;&gt;&lt;a href=&quot;#一月&quot;</summary>
+        
+      
+    
+    
+    
+    
+    <category term="年度总结" scheme="https://tao0845.github.io/tags/%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93/"/>
+    
+  </entry>
   
   <entry>
     <title>VianuCTF2025-Writeup</title>
@@ -486,33 +510,6 @@
     <category term="GenericWrite" scheme="https://tao0845.github.io/tags/GenericWrite/"/>
     
     <category term="RBCD" scheme="https://tao0845.github.io/tags/RBCD/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>MazeSec-Bicker</title>
-    <link href="https://tao0845.github.io/posts/b298e578/"/>
-    <id>https://tao0845.github.io/posts/b298e578/</id>
-    <published>2025-08-21T06:08:23.552Z</published>
-    <updated>2025-08-21T06:11:45.206Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;h2 id=&quot;端口扫描&quot;&gt;&lt;a href=&quot;#端口扫描&quot; class=&quot;headerlink&quot; title=&quot;端口扫描&quot;&gt;&lt;/a&gt;端口扫描&lt;/h2&gt;&lt;pre class=&quot;language-bash&quot; data-language=&quot;bash&quot;&gt;&lt;code</summary>
-        
-      
-    
-    
-    
-    <category term="MAZESEC" scheme="https://tao0845.github.io/categories/MAZESEC/"/>
-    
-    
-    <category term="DPAPI" scheme="https://tao0845.github.io/tags/DPAPI/"/>
-    
-    <category term="DNSAdmins" scheme="https://tao0845.github.io/tags/DNSAdmins/"/>
     
   </entry>
   
