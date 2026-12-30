@@ -336,7 +336,7 @@
         } catch (err) {}
 
         if (contentInput) contentInput.value = '';
-        setHint('发表成功（仅保存在当前浏览器本地）', false);
+        setHint('发表成功', false);
         renderComments();
       });
     }
